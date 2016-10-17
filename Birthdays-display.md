@@ -1,0 +1,4 @@
+# Overview
+As the company grows there is a need to better connect its employees, and one of very good occasions to do so is a company-wide announcement for empoloyees' birthday
+
+# Mock-ups
