@@ -3,6 +3,8 @@ The Content Display Page shows the content set by administrator on Arcadia TV.
 From the user perspective it is a regular web-page that can be opened in a browser
 
 # Acceptance Criteria
+
+
 ## Compatible with latest Chrome version 
 - Compatibility with Chrome 55 and higher (https://en.wikipedia.org/wiki/Google_Chrome_version_history)
 
